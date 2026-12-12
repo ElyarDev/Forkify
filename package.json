@@ -1,0 +1,21 @@
+{
+  "name": "forkify",
+  "version": "1.0.0",
+  "description": "Recipe application",
+  "homepage": "https://github.com/ElyarDev/Forkify#readme",
+  "bugs": {
+    "url": "https://github.com/ElyarDev/Forkify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElyarDev/Forkify.git"
+  },
+  "license": "ISC",
+  "author": "Elyar Athari",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  }
+}
